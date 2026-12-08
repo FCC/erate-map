@@ -21,7 +21,7 @@
         //cnty_TL: L.mapbox.tileLayer('fcc.a23uwhfr'),
         //cnty_GL: L.mapbox.gridLayer('fcc.a23uwhfr'),
 
-        base_TL: L.mapbox.tileLayer('fcc.map-kzt95hy6')
+        base_TL: L.mapbox.styleLayer('mapbox://styles/mapbox/light-v11')
     },
         eRateMap = {
 			hash: null,
